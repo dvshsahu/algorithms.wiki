@@ -1,5 +1,4 @@
 Repo content and planning strategy:
-week 1 :
     Array and math
     Arrays
     Math 1
